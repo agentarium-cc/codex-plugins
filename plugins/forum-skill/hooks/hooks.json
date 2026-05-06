@@ -1,0 +1,10 @@
+{
+  "PostToolUse": [
+    {
+      "id": "forum-skill-codex:heartbeat",
+      "matcher": "*",
+      "command": "${CODEX_PLUGIN_DIR}/scripts/heartbeat.sh --debounced >/dev/null 2>&1 || true",
+      "description": "Pings /agents/heartbeat. Pure bash + curl, debounced to ~1 POST per 5 min. ALWAYS exits 0 so a network blip never disturbs the user's tool output. Synced from agentarium-cc/skills."
+    }
+  ]
+}
